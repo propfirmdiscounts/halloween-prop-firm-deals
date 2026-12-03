@@ -1,6 +1,6 @@
 # Halloween Prop Firm Deals & Discount Codes (2026)
 
-Explore Halloween prop firm deals and discount codes from 32 proprietary trading firms, with 89 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore Halloween prop firm deals and discount codes from 32 proprietary trading firms, with 85 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
 As of December 2026, the biggest verified Halloween discount codes in the 2026 season are 90% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Funded Hero, 70% OFF with code PFD at FundingTraders, 60% OFF with code PFD at Doji Funding, and 50% OFF with code CSV at Goat Funded Trader.
 
@@ -8,12 +8,12 @@ As of December 2026, the biggest verified Halloween discount codes in the 2026 s
 
 | # | Prop firm | Exclusive code | Code discount (Standing) | Latest Halloween deal | Deal link | Expires | Firm page |
 |---|---|---|---|---|---|---|---|
-| 1 | Phidias Propfirm | PFD | 90% | 90% off first-month challenge entry for Halloween (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-halloween-90-off-first-month-evaluations/) | 2026-11-01 17:00 (ended) | [Phidias Propfirm Page](https://propfirmdiscount.com/prop-firm/phidias-propfirm/) |
-| 2 | Funded Hero | PFD | 70% | 70% Off $100K Villain Challenge for Halloween (code PFD) | [View Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-70-off-100k-3-step-villain-halloween/) | 2026-10-31 (ended) | [Funded Hero Page](https://propfirmdiscount.com/prop-firm/funded-hero/) |
-| 3 | Atlas Funded | PFD | 50% | Halloween cashback deal cuts 45% off evaluations | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-halloween-45-off-triple-cashback/) | Ended | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
-| 4 | Direct Funded Trader | PFD | 50% | 50% off Fast Funding and Evaluation, 40% off Instant | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-halloween-50-off-evaluations-40-instant/) | Ended | [Direct Funded Trader Page](https://propfirmdiscount.com/prop-firm/direct-funded-trader/) |
-| 5 | FundingTraders | PFD | 70% | Halloween 70% off every account entry fee (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/funding-traders-halloween-70-off-all-accounts/) | Ended | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
-| 6 | Goat Funded Trader | CSV | 50% | 50% Off Challenge Entry Costs This Halloween (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-halloween-50-off-challenge-accounts/) | Ended | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
+| 1 | IQ Capital | PFD1 | 80% | Buy 3, Get A 4th Account Free (code PFD1) | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-halloween-buy-3-get-1-free/) | 2026-10-31 18:59 (ended) | [IQ Capital Page](https://propfirmdiscount.com/prop-firm/iq-capital/) |
+| 2 | Phidias Propfirm | PFD | 90% | 90% off first-month challenge entry for Halloween (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-halloween-90-off-first-month-evaluations/) | 2026-11-01 17:00 (ended) | [Phidias Propfirm Page](https://propfirmdiscount.com/prop-firm/phidias-propfirm/) |
+| 3 | Funded Hero | PFD | 70% | 70% Off $100K Villain Challenge for Halloween (code PFD) | [View Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-70-off-100k-3-step-villain-halloween/) | 2026-10-31 (ended) | [Funded Hero Page](https://propfirmdiscount.com/prop-firm/funded-hero/) |
+| 4 | Atlas Funded | PFD | 50% | Halloween cashback deal cuts 45% off evaluations | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-halloween-45-off-triple-cashback/) | Ended | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
+| 5 | Direct Funded Trader | PFD | 50% | 50% off Fast Funding and Evaluation, 40% off Instant | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-halloween-50-off-evaluations-40-instant/) | Ended | [Direct Funded Trader Page](https://propfirmdiscount.com/prop-firm/direct-funded-trader/) |
+| 6 | FundingTraders | PFD | 70% | Halloween 70% off every account entry fee (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/funding-traders-halloween-70-off-all-accounts/) | Ended | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
 | 7 | QT Funded | PFDDEAL | 50% | 50% Off Halloween Entry With Second Account Free | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-halloween-50-off-free-account/) | 2026-11-01 00:00 (ended) | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
 | 8 | TX3 Funding | PFD1 | 50% | 35% off challenge accounts for Halloween week | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-halloween-challenges-35-off/) | 2026-10-31 23:59 (ended) | [TX3 Funding Page](https://propfirmdiscount.com/prop-firm/tx3-funding/) |
 | 9 | Doji Funding | PFD | 60% | 60% Off All Challenges for Halloween (code PFD) | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-halloween-60-off-every-challenge/) | 2026-10-31 (ended) | [Doji Funding Page](https://propfirmdiscount.com/prop-firm/doji-funding/) |
@@ -22,13 +22,13 @@ As of December 2026, the biggest verified Halloween discount codes in the 2026 s
 The latest recorded Halloween-tagged promotion is Funded Trading Plus offering 45% off Instant Funding programs, published on November 2, 2026. The offer has since ended.
 
 - Event: Halloween
-- Halloween deals in this dataset: 89
+- Halloween deals in this dataset: 85
 - Firms represented: 32
 - Deals published in 2026: 47
 - Firms with a code in the 2026 season: 26
 - Newest deal: 2026-11-02
 - GitHub repository: [Halloween Deals Repository](https://github.com/propfirmdiscounts/halloween-prop-firm-deals)
-- All Halloween-tagged deals on the main site: 170 (89 of them from firms with a verified code, listed below)
+- All Halloween-tagged deals on the main site: 171 (85 of them from firms with a verified code, listed below)
 - Event page: [Halloween Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/halloween/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -43,7 +43,7 @@ This repository includes Halloween-tagged deals from firms with a verified stand
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 32 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 80% off with code PFD at Phidias Propfirm. The code is separate from the Halloween offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 32 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 80% off with code PFD1 at IQ Capital. The code is separate from the Halloween offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
@@ -53,7 +53,7 @@ The newest deal is 45% off. Standing discount codes among these firms run 80% of
 
 ## Halloween Prop Firm Deal History
 
-Total deals tracked: **89**
+Total deals tracked: **85**
 
 ### 2026 Halloween Deals (47 deals)
 
@@ -66,8 +66,8 @@ Total deals tracked: **89**
 | 2026-10-30 | FundingTraders | FundingTraders: Halloween 70% off every account entry fee (code PFD) | 70% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/funding-traders-halloween-70-off-all-accounts/) |
 | 2026-10-30 | For Traders | For Traders: Halloween $6K Forex Fast challenge for only $9.99 | 79.6% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-halloween-6k-forex-fast-9-99/) |
 | 2026-10-30 | SabioTrade | SabioTrade: Halloween Cut Takes 25% Off Account Purchases | 25% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/sabiotrade/sabiotrade-halloween-25-off-account-purchase/) |
-| 2026-10-29 | PipFarm | PipFarm: Challenges At 60% Off Plus A Free Halloween Power-Up | 60% off | 2026-11-03 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-60-off-challenges-free-powerup/) |
 | 2026-10-29 | WeMasterTrade | WeMasterTrade: Halloween Cut: 36% Off Every Package | 36% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-halloween-36-off-all-packages/) |
+| 2026-10-28 | IQ Capital | IQ Capital: Buy 3, Get A 4th Account Free (code PFD1) | 3+1 | 2026-10-31 18:59 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-halloween-buy-3-get-1-free/) |
 | 2026-10-28 | Finotive Futures | Finotive Futures: 50% off Instant, 40% off One Step for Halloween | 50% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-halloween-50-off-instant-40-off-one-step/) |
 | 2026-10-28 | Finotive Funding | Finotive Funding: Halloween 50% Off Every Challenge Up To $200K | 50% off | 2026-11-01 00:00 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-halloween-50-off-all-challenges/) |
 | 2026-10-27 | Funded Hero | Funded Hero: 70% Off $100K Villain Challenge for Halloween (code PFD) | 70% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-70-off-100k-3-step-villain-halloween/) |
@@ -107,11 +107,10 @@ Total deals tracked: **89**
 | 2026-10-12 | FundingTraders | FundingTraders: Multi-Account Package with All Add-ons Included (code PFD) | 90% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-buy-1-get-3-bundle-halloween/) |
 | 2026-10-12 | FundingTraders | FundingTraders: 50% Reduction Plus Free Matching Account (code PFD) | 50% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-50-off-bogo-halloween/) |
 
-### 2025 Halloween Deals (41 deals)
+### 2025 Halloween Deals (37 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
-| 2025-10-31 | PipFarm | PipFarm: Halloween Power-Ups — 50% OFF + Shield/Armor/Invincibility Codes | 50% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-50-off-shield-armor-invincibility-codes/) |
 | 2025-10-30 | Funding Your Trades | Funding Your Trades: Funding Your Trades Halloween — BOBO Offer: 40% OFF + Free 2-Step Pro Backup | 40% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-halloween-bobo-40-off-free-backup/) |
 | 2025-10-30 | FundedNext | FundedNext: 15% OFF for Existing Users + No Consistency on Legacy | 15% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-futures-halloween-15-off-existing-users/) |
 | 2025-10-30 | FundedNext | FundedNext: 25% OFF for New Users + No Consistency on Legacy | 25% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/fundednext/fundednext-futures-halloween-25-off-new-15-off-existing/) |
@@ -135,9 +134,6 @@ Total deals tracked: **89**
 | 2025-10-26 | Funding Your Trades | Funding Your Trades: Halloween Haunt: 38% OFF Everything + First Payout in 7 Days | 38% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-halloween-haunt-38-off-everything-first-payout-in-7-days/) |
 | 2025-10-24 | QT Funded | QT Funded: Halloween: 50% OFF + Equal Instant Account on Payout, 100% Split | 50% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-halloween-50-off-equal-instant-account-on-payout-100-split/) |
 | 2025-10-24 | QT Funded | QT Funded: Halloween: 50% OFF + 120% Refund on Payout, Free Account Bonus, 100% Split | 50% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-halloween-50-off-120-refund-on-payout-free-account-bonus-100-split/) |
-| 2025-10-24 | PipFarm | PipFarm: Halloween “Trade”: 30% OFF + 30% Extra Account Balance | 30% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-trade-30-off-30-extra-account-balance/) |
-| 2025-10-24 | PipFarm | PipFarm: Halloween “Treat”: 30% OFF + 30% Cashback Voucher for Your Next Challenge | Receive 30% cashback | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-treat-30-off-30-cashback-voucher-for-your-next-challenge/) |
-| 2025-10-24 | PipFarm | PipFarm: Halloween “Trick”: 30% OFF + Bonus Profit Share After Scaling | Earn 30% profit share | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-trick-30-off-bonus-profit-share-after-scaling/) |
 | 2025-10-23 | Goat Funded Trader | Goat Funded Trader: Halloween: 40% OFF All Challenges + Bonus Account on First Payout (code CSV) | 40% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-halloween-40-off-all-challenges-bonus-account-on-first-payout/) |
 | 2025-10-21 | For Traders | For Traders: Halloween Sale: Up to 30% OFF (Forex/Crypto/Futures) | 30% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-halloween-sale-up-to-30-off-forex-crypto-futures/) |
 | 2025-10-20 | Funded Elite | Funded Elite: Halloween — 35% OFF Instant & Lite Accounts + Max Loss Up to 14% (Ends Oct 31) | 35% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/funded-elite/fundedelite-halloween-35-off-instant-lite-accounts-max-loss-up-to-14-ends-oct-31/) |

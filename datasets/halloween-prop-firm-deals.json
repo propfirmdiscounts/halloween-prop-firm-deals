@@ -140,26 +140,6 @@
     "activation_link": "https://propfirmdiscount.com/go/sabiotrade"
   },
   {
-    "deal_id": 13062,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Challenges At 60% Off Plus A Free Halloween Power-Up",
-    "event": "Halloween",
-    "offer_type": "coupon",
-    "scope": [
-      "Every Challenge, Free Power-Up, Multiple Uses"
-    ],
-    "discount_value": "60%",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2026-10-29",
-    "date_exp": "2026-11-03 (ended)",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-60-off-challenges-free-powerup/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2026-10-29",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
-  },
-  {
     "deal_id": 13060,
     "prop_firm": "WeMasterTrade",
     "prop_firm_slug": "wemastertrade",
@@ -178,6 +158,26 @@
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/wemastertrade/",
     "last_verified": "2026-10-29",
     "activation_link": "https://propfirmdiscount.com/go/wemastertrade"
+  },
+  {
+    "deal_id": 13570,
+    "prop_firm": "IQ Capital",
+    "prop_firm_slug": "iq-capital",
+    "title": "Buy 3, Get A 4th Account Free (code PFD1)",
+    "event": "Halloween",
+    "offer_type": "coupon",
+    "scope": [
+      "All Challenges, Instant Funding Accounts, One-Checkout Purchases, First-Payout Refund, Trading Competition"
+    ],
+    "discount_value": "3+1",
+    "standing_code": "PFD1",
+    "standing_discount": "80%",
+    "date_published": "2026-10-28",
+    "date_exp": "2026-10-31 18:59 (ended)",
+    "post_url": "https://propfirmdiscount.com/deals/iq-capital/iq-capital-halloween-buy-3-get-1-free/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/iq-capital/",
+    "last_verified": "2026-10-28",
+    "activation_link": "https://propfirmdiscount.com/go/iq-capital"
   },
   {
     "deal_id": 13055,
@@ -331,7 +331,7 @@
     ],
     "discount_value": "50%",
     "standing_code": "CSV",
-    "standing_discount": "50%",
+    "standing_discount": "35%",
     "date_published": "2026-10-26",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-halloween-50-off-challenge-accounts/",
@@ -940,26 +940,6 @@
     "activation_link": "https://propfirmdiscount.com/go/fundingtraders"
   },
   {
-    "deal_id": 9462,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Halloween Power-Ups — 50% OFF + Shield/Armor/Invincibility Codes",
-    "event": "Halloween",
-    "offer_type": "deal",
-    "scope": [
-      "All Account Types"
-    ],
-    "discount_value": "50%",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2025-10-31",
-    "date_exp": "Ended",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-50-off-shield-armor-invincibility-codes/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2025-10-31",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
-  },
-  {
     "deal_id": 9461,
     "prop_firm": "Funding Your Trades",
     "prop_firm_slug": "funding-your-trades",
@@ -1420,66 +1400,6 @@
     "activation_link": "https://propfirmdiscount.com/go/qtfunded"
   },
   {
-    "deal_id": 9402,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Halloween “Trade”: 30% OFF + 30% Extra Account Balance",
-    "event": "Halloween",
-    "offer_type": "coupon",
-    "scope": [
-      "100K Challenge"
-    ],
-    "discount_value": "30%",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2025-10-24",
-    "date_exp": "Ended",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-trade-30-off-30-extra-account-balance/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2025-10-24",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
-  },
-  {
-    "deal_id": 9401,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Halloween “Treat”: 30% OFF + 30% Cashback Voucher for Your Next Challenge",
-    "event": "Halloween",
-    "offer_type": "coupon",
-    "scope": [
-      "100K Account"
-    ],
-    "discount_value": "Receive 30% cashback",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2025-10-24",
-    "date_exp": "Ended",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-treat-30-off-30-cashback-voucher-for-your-next-challenge/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2025-10-24",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
-  },
-  {
-    "deal_id": 9400,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Halloween “Trick”: 30% OFF + Bonus Profit Share After Scaling",
-    "event": "Halloween",
-    "offer_type": "coupon",
-    "scope": [
-      "On All Accounts"
-    ],
-    "discount_value": "Earn 30% profit share",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2025-10-24",
-    "date_exp": "Ended",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-halloween-trick-30-off-bonus-profit-share-after-scaling/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2025-10-24",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
-  },
-  {
     "deal_id": 9399,
     "prop_firm": "Goat Funded Trader",
     "prop_firm_slug": "goat-funded-trader",
@@ -1491,7 +1411,7 @@
     ],
     "discount_value": "40%",
     "standing_code": "CSV",
-    "standing_discount": "50%",
+    "standing_discount": "35%",
     "date_published": "2025-10-23",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-halloween-40-off-all-challenges-bonus-account-on-first-payout/",
