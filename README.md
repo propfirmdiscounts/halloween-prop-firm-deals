@@ -2,7 +2,7 @@
 
 Explore Halloween prop firm deals and discount codes from 32 proprietary trading firms, with 85 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of December 2026, the biggest verified Halloween discount codes in the 2026 season are 90% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Funded Hero, 70% OFF with code PFD at FundingTraders, 60% OFF with code PFD at Doji Funding, and 50% OFF with code CSV at Goat Funded Trader.
+As of December 2026, the biggest verified Halloween discount codes in the 2026 season are 90% OFF with code PFD at Phidias Propfirm, 70% OFF with code PFD at Funded Hero, 70% OFF with code PFD at FundingTraders, 60% OFF with code PFD at Doji Perps, and 50% OFF with code CSV at Goat Funded Trader.
 
 ## Prop Firms with the Highest Halloween Discounts 2026
 
@@ -15,9 +15,9 @@ As of December 2026, the biggest verified Halloween discount codes in the 2026 s
 | 5 | Funded Hero | PFD | 70% | 70% Off $100K Villain Challenge for Halloween (code PFD) | [View Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-70-off-100k-3-step-villain-halloween/) | 2026-10-31 (ended) | [Funded Hero Page](https://propfirmdiscount.com/prop-firm/funded-hero/) |
 | 6 | Goat Funded Trader | CSV | 50% | 50% Off Challenge Entry Costs This Halloween (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-halloween-50-off-challenge-accounts/) | Ended | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
 | 7 | Atlas Funded | PFD | 50% | Halloween cashback deal cuts 45% off evaluations | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-halloween-45-off-triple-cashback/) | Ended | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
-| 8 | Direct Funded Trader | PFD | 50% | 50% off Fast Funding and Evaluation, 40% off Instant | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-halloween-50-off-evaluations-40-instant/) | Ended | [Direct Funded Trader Page](https://propfirmdiscount.com/prop-firm/direct-funded-trader/) |
-| 9 | Doji Funding | PFD | 60% | 60% Off All Challenges for Halloween (code PFD) | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-halloween-60-off-every-challenge/) | 2026-10-31 (ended) | [Doji Funding Page](https://propfirmdiscount.com/prop-firm/doji-funding/) |
-| 10 | QT Funded | PFDDEAL | 50% | 50% Off Halloween Entry With Second Account Free | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-halloween-50-off-free-account/) | 2026-11-01 00:00 (ended) | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
+| 8 | Blue Guardian | PFD | 25% | Reserve accounts cut by 25% with promo code (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-25-off-reserve-accounts/) | Ended | [Blue Guardian Page](https://propfirmdiscount.com/prop-firm/blue-guardian/) |
+| 9 | Direct Funded Trader | PFD | 50% | 50% off Fast Funding and Evaluation, 40% off Instant | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-halloween-50-off-evaluations-40-instant/) | Ended | [Direct Funded Trader Page](https://propfirmdiscount.com/prop-firm/direct-funded-trader/) |
+| 10 | Doji Perps | PFD | 60% | 60% Off All Challenges for Halloween (code PFD) | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-halloween-60-off-every-challenge/) | 2026-10-31 (ended) | [Doji Perps Page](https://propfirmdiscount.com/prop-firm/doji-funding/) |
 
 The latest recorded Halloween-tagged promotion is Funded Trading Plus offering 45% off Instant Funding programs, published on November 2, 2026. The offer has since ended.
 
@@ -79,7 +79,7 @@ Total deals tracked: **85**
 | 2026-10-26 | TX3 Funding | TX3 Funding: 35% off every account in a Halloween weekend flash | 35% off | 2026-10-25 23:59 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-graveyard-shift-35-off-all-accounts/) |
 | 2026-10-26 | Direct Funded Trader | Direct Funded Trader: 50% off Fast Funding and Evaluation, 40% off Instant | 40% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-halloween-50-off-evaluations-40-instant/) |
 | 2026-10-26 | For Traders | For Traders: 25% Off Every Challenge This Halloween | 25% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-halloween-25-off-any-challenge/) |
-| 2026-10-26 | Doji Funding | Doji Funding: 60% Off All Challenges for Halloween (code PFD) | 60% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-halloween-60-off-every-challenge/) |
+| 2026-10-26 | Doji Perps | Doji Perps: 60% Off All Challenges for Halloween (code PFD) | 60% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-halloween-60-off-every-challenge/) |
 | 2026-10-26 | Atlas Funded | Atlas Funded: Halloween cashback deal cuts 45% off evaluations | 45% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-halloween-45-off-triple-cashback/) |
 | 2026-10-26 | Instant Funding | Instant Funding: Halloween 30% off every account price | 30% off | 2026-11-01 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-halloween-30-off-all-accounts/) |
 | 2026-10-26 | Funded Elite | Funded Elite: Halloween cut of 40% on five challenge types | 40% off | 2026-10-31 23:59 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-halloween-40-off-five-challenge-models/) |
