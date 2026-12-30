@@ -17,7 +17,7 @@ As of December 2026, the biggest verified Halloween discount codes in the 2026 s
 | 7 | Atlas Funded | PFD | 50% | Halloween cashback deal cuts 45% off evaluations | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-halloween-45-off-triple-cashback/) | Ended | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
 | 8 | Direct Funded Trader | PFD | 50% | 50% off Fast Funding and Evaluation, 40% off Instant | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-halloween-50-off-evaluations-40-instant/) | Ended | [Direct Funded Trader Page](https://propfirmdiscount.com/prop-firm/direct-funded-trader/) |
 | 9 | QT Funded | PFDDEAL | 50% | 50% Off Halloween Entry With Second Account Free | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-halloween-50-off-free-account/) | 2026-11-01 00:00 (ended) | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
-| 10 | AquaFunded | PFD | 35% | 35% off all account sizes across CFD and Futures | [View Deal](https://propfirmdiscount.com/deals/aquafunded/aquafunded-halloween-35-off-all-accounts-cfd-futures/) | Ended | [AquaFunded Page](https://propfirmdiscount.com/prop-firm/aquafunded/) |
+| 10 | Blue Guardian | PFD | 25% | Reserve accounts cut by 25% with promo code (code PFD) | [View Deal](https://propfirmdiscount.com/deals/blue-guardian/blue-guardian-25-off-reserve-accounts/) | Ended | [Blue Guardian Page](https://propfirmdiscount.com/prop-firm/blue-guardian/) |
 
 The latest recorded Halloween-tagged promotion is Funded Trading Plus offering 45% off Instant Funding programs, published on November 2, 2026. The offer has since ended.
 
