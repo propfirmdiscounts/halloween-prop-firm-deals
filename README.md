@@ -10,7 +10,7 @@ As of January 2027, the biggest verified Halloween discount codes in the 2026 se
 
 | # | Prop firm | Exclusive code | Code discount (Standing) | Latest Halloween deal | Deal link | Expires | Firm page |
 |---|---|---|---|---|---|---|---|
-| 1 | IQ Capital | PFD1 | 85% | Buy 3, Get A 4th Account Free (code PFD1) | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-halloween-buy-3-get-1-free/) | 2026-10-31 18:59 (ended) | [IQ Capital Page](https://propfirmdiscount.com/prop-firm/iq-capital/) |
+| 1 | IQ Capital | PFD1 | 80% | Buy 3, Get A 4th Account Free (code PFD1) | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-halloween-buy-3-get-1-free/) | 2026-10-31 18:59 (ended) | [IQ Capital Page](https://propfirmdiscount.com/prop-firm/iq-capital/) |
 | 2 | Phidias Propfirm | PFD | 90% | 90% off first-month challenge entry for Halloween (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-halloween-90-off-first-month-evaluations/) | 2026-11-01 17:00 (ended) | [Phidias Propfirm Page](https://propfirmdiscount.com/prop-firm/phidias-propfirm/) |
 | 3 | Finotive Funding | PFDC | 65% | 65% off every account, every type and size | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account/) | 2026-11-02 17:59 (ended) | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
 | 4 | Funded Hero | PFD | 70% | 70% Off $100K Villain Challenge for Halloween (code PFD) | [View Deal](https://propfirmdiscount.com/deals/funded-hero/funded-hero-70-off-100k-3-step-villain-halloween/) | 2026-10-31 (ended) | [Funded Hero Page](https://propfirmdiscount.com/prop-firm/funded-hero/) |
@@ -45,11 +45,11 @@ This repository includes Halloween-tagged deals from firms with a verified stand
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 32 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 85% off with code PFD1 at IQ Capital. The code is separate from the Halloween offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 32 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 80% off with code PFD1 at IQ Capital. The code is separate from the Halloween offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
-The newest deal is 45% off. Standing discount codes among these firms run 85% off, and every deal in the history below states its own figure.
+The newest deal is 45% off. Standing discount codes among these firms run 80% off, and every deal in the history below states its own figure.
 
 ---
 
